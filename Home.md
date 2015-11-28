@@ -8,4 +8,4 @@
 
 * E wholetone
 * F Locrian
-* Bbb chord
+* Bbbsus2 chord
