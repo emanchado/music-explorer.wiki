@@ -4,7 +4,6 @@
 * Make Enter work when writing chords
 * Improve alignment and such of the chord textbox
 * Add the chord importer
-* Show proper # and b in chord names (in the <Chord> element)
 * Visually highlight piano keys in chords
 
 # Testcases
